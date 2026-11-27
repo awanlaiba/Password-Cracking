@@ -29,21 +29,21 @@ This exercise demonstrates why **short/common passwords are cracked almost insta
 2. Downloaded and installed **Johnny**, the GUI wrapper for JTR.
 3. Pointed Johnny to the `john.exe` executable under *Settings*.
 
-   ![Johnny settings — pointing to the John the Ripper executable](JTR_settings.png)
+   ![Johnny settings — pointing to the John the Ripper executable](https://github.com/awanlaiba/Password-Cracking/blob/main/JTR%20settings.png?raw=true)
 
 4. Extracted a crackable hash from the encrypted PDF using the **Online Hash Crack — PDF Hash Extractor** tool (`pdf2john` under the hood), producing a hash starting with `$pdf$...`.
 
-   ![PDF hash extracted in $pdf$... format using the online hash extractor](Online_Hash_for_JTR.png)
+   ![PDF hash extracted in $pdf$... format using the online hash extractor](https://github.com/awanlaiba/Password-Cracking/blob/main/Online%20Hash%20for%20JTR.png?raw=true)
 
 5. Saved the hash into a `hash1.txt` file and loaded it into Johnny via *Open password file*.
 6. Clicked **Start new attack** and let JTR run its dictionary/wordlist attack.
 7. JTR cracked the password successfully:
 
-   ![Johnny GUI showing the cracked password "good-luck" at 100% progress](Password_cracked.png)
+   ![Johnny GUI showing the cracked password "good-luck" at 100% progress](https://github.com/awanlaiba/Password-Cracking/blob/main/Password%20cracked%20with%20JTR.png?raw=true)
 
 8. Opened the PDF in Adobe Reader using the recovered password and captured the flag.
 
-   ![Recovered PDF opened successfully after entering the cracked password](PDF_recovered_with_JTR.png)
+   ![Recovered PDF opened successfully after entering the cracked password](https://github.com/awanlaiba/Password-Cracking/blob/main/PDF%20recovered%20with%20JTR.png?raw=true)
 
 ### Result
 ✅ Password cracked successfully using JTR/Johnny — file unlocked and flag captured.
@@ -58,11 +58,11 @@ This exercise demonstrates why **short/common passwords are cracked almost insta
 1. Opened the **Networkwalks Hash Calculator** (`networkwalks.com/hash-calculator`) and uploaded the locked PDF under the **PDF** tab.
 2. The tool parsed the file locally in-browser and extracted a `pdf2john`/hashcat-compatible hash (`$pdf$4*4*128*...`), along with metadata: **Revision R4, Version V4, 128-bit key**.
 
-   ![Networkwalks Hash Calculator extracting the PDF hash locally in the browser](Networkwalks_Hash_Calculator.png)
+   ![Networkwalks Hash Calculator extracting the PDF hash locally in the browser](https://github.com/awanlaiba/Password-Cracking/blob/main/Networkwalks%20Hash%20Calculator.png?raw=true)
 
 3. Copied the full hash and pasted it into the **Networkwalks Password Cracker** (`networkwalks.com/password-cracker`), which runs a dictionary attack (the same concept JTR uses) using a built-in 100-word list.
 
-   ![Networkwalks Password Cracker running a dictionary attack against the extracted hash](Networkwalks_Password_Calculator.png)
+   ![Networkwalks Password Cracker running a dictionary attack against the extracted hash](https://github.com/awanlaiba/Password-Cracking/blob/main/Networkwalks%20Password%20Calculator.png?raw=true)
 
 4. The tool worked through the candidate list and found a match:
 
@@ -70,7 +70,7 @@ This exercise demonstrates why **short/common passwords are cracked almost insta
 
 5. Opened the PDF with the recovered password and captured the flag.
 
-   ![PDF recovered and opened using the password cracked via Networkwalks tools](PDF_recovered_with_networkwalks_pwd_cracker_.png)
+   ![PDF recovered and opened using the password cracked via Networkwalks tools](https://github.com/awanlaiba/Password-Cracking/blob/main/PDF%20recovered%20with%20networkwalks%20pwd%20cracker%20.png?raw=true)
 
 ### Result
 ✅ Password cracked successfully using Networkwalks' online Hash Calculator + Password Cracker — no local installation needed.
